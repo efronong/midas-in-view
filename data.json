@@ -1,31 +1,31 @@
 {
- "checkedAt": "2026-12-19T13:38:37+08:00",
+ "checkedAt": "2026-12-20T13:31:25+08:00",
  "spot": {
   "usdPerOz": 3657.75,
-  "prevCloseUsdPerOz": 3675.27,
-  "at": "2026-12-19T05:38:10Z",
+  "prevCloseUsdPerOz": 3657.75,
+  "at": "2026-12-20T05:31:01Z",
   "status": "verified",
   "source": "gold-api.com (spot XAU/USD)",
   "url": "https://gold-api.com/",
-  "prevSource": "Previous daily reading (2026-12-18)",
+  "prevSource": "Previous daily reading (2026-12-19)",
   "prevUrl": "https://gold-api.com/"
  },
  "fx": {
   "MYR": {
-   "rate": 4.1858,
+   "rate": 4.1856,
    "status": "verified",
    "note": {
-    "en": "Daily reference rate from ExchangeRate-API (Sat, 19 Dec 2026).",
-    "zh": "ExchangeRate-API 每日参考汇率（Sat, 19 Dec 2026）。"
+    "en": "Daily reference rate from ExchangeRate-API (Sun, 20 Dec 2026).",
+    "zh": "ExchangeRate-API 每日参考汇率（Sun, 20 Dec 2026）。"
    },
    "url": "https://www.exchangerate-api.com/"
   },
   "HKD": {
-   "rate": 7.8351,
+   "rate": 7.835,
    "status": "verified",
    "note": {
-    "en": "Daily reference rate from ExchangeRate-API (Sat, 19 Dec 2026).",
-    "zh": "ExchangeRate-API 每日参考汇率（Sat, 19 Dec 2026）。"
+    "en": "Daily reference rate from ExchangeRate-API (Sun, 20 Dec 2026).",
+    "zh": "ExchangeRate-API 每日参考汇率（Sun, 20 Dec 2026）。"
    },
    "url": "https://www.exchangerate-api.com/"
   },
@@ -364,6 +364,12 @@
    "v": 3657.75,
    "s": "gold-api.com (spot XAU/USD)",
    "u": "https://gold-api.com/"
+  },
+  {
+   "d": "2026-12-20",
+   "v": 3657.75,
+   "s": "gold-api.com (spot XAU/USD)",
+   "u": "https://gold-api.com/"
   }
  ],
  "week52": {
@@ -488,22 +494,37 @@
  "news": [
   {
    "region": "Malaysia",
-   "date": "2026-12-19T03:51:52+00:00",
+   "date": "2026-12-20T03:37:47+00:00",
    "auto": true,
    "h": {
-    "en": "META_TITLE_QUOTE",
-    "zh": "META_TITLE_QUOTE"
+    "en": "Malaysia inflation seen edging higher",
+    "zh": "Malaysia inflation seen edging higher"
    },
    "i": {
-    "en": "Check the article for how this affects supply, demand, the dollar or interest rates.",
-    "zh": "请查看原文，了解其对供需、美元或利率的影响。"
+    "en": "Inflation news: hot inflation can lift gold as a hedge, but may also raise rate-hike odds.",
+    "zh": "通胀消息：通胀偏高可提升黄金的保值需求，但也可能增加加息预期。"
    },
-   "s": "Yahoo Finance",
-   "u": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9LRXk3WmZ5Y1MwZVR2TUhJNEJYakk2Z3ZPbHkyWklVNkdJTnB3bjBpb0ctRzhrUzNhUmstaFJfUkJ0SVZ3VmRGTVJGS3F3aG95?oc=5"
+   "s": "NST Online",
+   "u": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOLV9qR2gzaFhiZ0JZNDAwUmd2aVpxclRJQU5PZXRqUXNNaHNQa0pZN3k5dC1ja0RWeldHYXl6ZW9DQzd1UjdUejJRUlJ2dGV3aG4tN0EwdC1NZGFDdjl0eUp3aWNKanJUNE5OY2FaV1RRdld6WExzSEU4SDUtbUZUWlBoRnc2RDgzcV9Sek53M2YyNEhoUDEtQ9IBngFBVV95cUxOVUJocGJFZFlUV1VxWTEzR1lDYURTY0dRM3lfalJsREs2Si0xRG5qOUJYVWdUZ1hYVVljVTZkSnZDMUJlOVRYVnY3WWRhaURKQWhKczNCZ3R5dW1wSk9MbUZPSVZwNjZwMjBlelZLdU5oanJLaWVRR25yc1NfOWtmbkE3dk5UejhmNDRzaFpCRlZKTkM3Ul9BV1ZNNFR1UQ?oc=5"
+  },
+  {
+   "region": "US",
+   "date": "2026-12-19T20:37:41+00:00",
+   "auto": true,
+   "h": {
+    "en": "Gold Bulls Seize on Warsh Remarks as Dollar Dumps",
+    "zh": "Gold Bulls Seize on Warsh Remarks as Dollar Dumps"
+   },
+   "i": {
+    "en": "US dollar news: a stronger dollar usually makes gold cheaper in USD and dearer in other currencies.",
+    "zh": "美元消息：美元走强通常压低以美元计的金价，并推高以其他货币计的金价。"
+   },
+   "s": "Forex.com",
+   "u": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPVjVpNU5LNTlLNUtNX2txLU9QYm1CUTN2dWZEdnVXTlR1VzhkYVRDS0Q0dWx5YUxrd3JyVjZKUEZwOVZ3eWxNMl9XcC05Ymp4cnM0cUZrOHNCZUZDNURwMWh0cTg2a1FCN1psVXNDT3hudy1yVW44blMzNlhGeE9wWWRhT3hoTU42a3lCU1liaGxyNHk4MURLdA?oc=5"
   },
   {
    "region": "Malaysia",
-   "date": "2026-12-19T02:03:57+00:00",
+   "date": "2026-12-19T13:20:46+00:00",
    "auto": true,
    "h": {
     "en": "GOLD to glitter next year",
@@ -547,6 +568,21 @@
    "u": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE85ampqeFNNTVBUaS1aazJib3J6aloxNXM3N2lnSG1USHVDMzRCaHN1WXRCUmwwdy16MkQ1TW5EMnZhaGttelJLVXhWTmFNZzZYUUNJSVNvd05WSkh3Y2dFN1MtaXBTQQ?oc=5"
   },
   {
+   "region": "UAE",
+   "date": "2026-12-18T05:25:00+00:00",
+   "auto": true,
+   "h": {
+    "en": "Dubai gold prices fall: Why UAE shoppers have reason to cheer",
+    "zh": "Dubai gold prices fall: Why UAE shoppers have reason to cheer"
+   },
+   "i": {
+    "en": "UAE: the dirham is pegged to the USD, so Dubai gold rates follow spot gold almost one-for-one.",
+    "zh": "阿联酋：迪拉姆与美元挂钩，迪拜金价几乎与现货同步。"
+   },
+   "s": "Khaleej Times",
+   "u": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQMkoyd2otWHluY0N6WElwdmNQQkd3TUE2dFhXdTNIY2V0MDgtb0hXVC1BYjVnTXY2Tm53WWFmN3hhdkVpY2FEc0xpUmRhM0NiSVFJQmpTX2E2cE9EcGhIcVktYmpQUWk3WXV3eUI2SFdkVkYwNlJRS01EaUg3SHJjOW95VXVkS2dwQmRSenpuMW9zUUtSRzN5WnFFSmx5N3fSAacBQVVfeXFMTWU0R2dKVUU4QUVpblJxTmpzb0RvRHg4Z1B0emliSXQzSm1vQl83VHZIVDNZUDJub2dzMWRXQ2hjTTdURXBXOTEteHRrNHMta0VCV3dMMktmLUpHU1gtb1pTWENXdlRLbEk0dVdEcE5RamtpR2pDN08yY2ZLY0Mxb1ZnS2dlSFVPWkoyMnFWMjc4OXNnc2VIM014TjZ5ZkFWd19SVGl6WG8?oc=5"
+  },
+  {
    "region": "US",
    "date": "2026-12-18T01:03:00+00:00",
    "auto": true,
@@ -577,6 +613,21 @@
    "u": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQWDB2SzF4ajFHQUk4aDZIWDh0WmFsT1FaQmMzZlJZai1ndlYxY3A5QlcyUjB6Q1ROVzFNN3NIX2VGdGJpdWp1U213WlZUdEYyd3dtMDQ1MXppcmd4VGtiVFpLZnJieEdmdlJHd3ExZ2dnWDhSNTVOQm5ZandTcF9tRGY1eWtGeTdTTnlHVUZFMmVRd0V1c25Na1BjU3NVNGV1aWlya1NIYnc0Mm9adWJyX2l3QmEwcmRxTXJGa2szSjQ4NFRuRFl5RVUtOC0xM3lyNDVvdlBn0gHWAUFVX3lxTE9FZ3hpVGN6NUlYOFVLbW5DYWNDd0NZaF9jWThFVUljZ2U1cUtGS05JYTBPVGxHODJMX3V5RjdkT2p6NGlkWld4eFZpUGE0RmhyV1QzdVRQNVdCdnd5MHZWWXVsMVF3NmplaGZ6cG1ybi1Jd2ZYMkN4YnNTaTVTOFY1bnB3SlNabTJUMnlBZGVOemc5cGJ2d3RJSEJFY21iSm5XUXYzODcydlcyODRzLUhvdXZBSURaNVROOWNrNUZBYzdaTkVEdTI1WWNicll2MnFNeWJWWXc?oc=5"
   },
   {
+   "region": "Global",
+   "date": "2026-12-17T07:15:59+00:00",
+   "auto": true,
+   "h": {
+    "en": "World Gold Council: Global central bank gold buying momentum continued in October, with China emerging as the largest buyer.",
+    "zh": "World Gold Council: Global central bank gold buying momentum continued in October, with China emerging as the largest buyer."
+   },
+   "i": {
+    "en": "Central-bank demand is a longer-term support for gold; it rarely moves daily prices on its own.",
+    "zh": "央行需求是金价的长期支撑因素，单独很少左右日内价格。"
+   },
+   "s": "Moomoo",
+   "u": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPRVBBaU5FRjhjanpqMWxoMEYtMHpxVkxVWHc1Y3lrRWRSQ1JSTEg5Wms5SURncVVERUJzNVlxMTA1dGliUFRfektmLWNucm93YnhmcDFEUDNlX1pid0Y1c1lONDg1Sm9seTJHTHNqMW9qblJRMk5ienZUSlprMHM4SDlramV0Wmd4Y2FzUnZsZ3VYMWlmamhkdkU0dHRSNzhzTXNkam5Gc2lRT2RVcFBEeks1bw?oc=5"
+  },
+  {
    "region": "UAE",
    "date": "2026-12-17T06:31:01+00:00",
    "auto": true,
@@ -590,58 +641,13 @@
    },
    "s": "Livemint",
    "u": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQUU93Rkl1YW9PWkQyS3B0SlNJcFpKSk5GNTIwbGVBN05JVUZhVHYzYnVnOG1mNEN1ZFhrRkZmWkN2OHlLWXdmMTVmSTBPdklQU253NHVQdktjdWZ1QUZ6NVFNRWlSaVl6YTdwSnVfZFl4N3FVbThJeDduSHliVWVvWUlFWHB4a28tY05aX0J3YV9TMHFQcGZIdnhqdG5peWlKMWJwSFlFUnlOWWhvSEhIamh3ZWpzSUtTZVktQUJvcEpTckoxT3o3cnU2X1R5aHlRSGVMSVc5Wm52Q0lsZHNHSjJNdnRIbGR2Y1B6b2NINjNHRUJfNnoxMi1ycTl4OGPSAYQCQVVfeXFMUGxaVmtubmMyX0t5RFJBYkpGQzhlSDN3Q2h6LTM1X01VVFI1M0tpelJRZjFmMlZ4LWhtbkNQblljeUNIdks0UnVCQlpLejNGUGRnaHVwdmMyVU01NFpWLUN4SkFiUXMzMlBsTE96TE9TbktKaG5FbjZZcWlSd3FhYTlMa1pIa0ljYkwyMWJqRklaYl9Mbm9kLUNJNWFMQ1lRZEZBbFJUeW5sZmhyWDNhWmVYWUN2eGJ3WjlmZzU5Q3Z6UXpsZllDaWVwTzU1Z0xkNS1qcGE1RlhmQkNZb0pKUFVsMFNWZUpGaVhBYXFXX2FDbFFET3NjT1dIMWpZOXdZWmxIRmI?oc=5"
-  },
-  {
-   "region": "US",
-   "date": "2026-12-17T03:36:58+00:00",
-   "auto": true,
-   "h": {
-    "en": "Gold gains as dollar softens, Fed rate concerns linger",
-    "zh": "Gold gains as dollar softens, Fed rate concerns linger"
-   },
-   "i": {
-    "en": "Interest-rate news: higher US rates or yields usually weigh on gold; lower ones tend to support it.",
-    "zh": "利率消息：美国利率或收益率上升通常压制金价，下降则往往利好金价。"
-   },
-   "s": "The Edge Malaysia",
-   "u": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE0zdzg2Z3Fxbl9UM2dHMm1wRVItQnBuTzFHT21DRFA5QTZnclh0NW53TGkzdjJRNW9vNFZjNWk1WFFpSGd1clNaWW5oU2hZVGlr?oc=5"
-  },
-  {
-   "region": "Global",
-   "date": "2026-12-16T10:45:48+00:00",
-   "auto": true,
-   "h": {
-    "en": "Central Banks Split on Gold as Price Swings",
-    "zh": "Central Banks Split on Gold as Price Swings"
-   },
-   "i": {
-    "en": "Central-bank demand is a longer-term support for gold; it rarely moves daily prices on its own.",
-    "zh": "央行需求是金价的长期支撑因素，单独很少左右日内价格。"
-   },
-   "s": "Yicai Global",
-   "u": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPWUdrMF96TGtJWi13SW1Kb09SSEh5b1VHVlFTUG1naDVTT1dxeDZGakphV2pKTEpwaFU2bmJTUjE0aDBoWlNOOWM1eGRZSTQ3dGViTldnaEY4UkpxS1dSN3E2U3h4TGFiN1c5U0s1cDhXbjByT3BMQ01YSmhfdXNSeHVn?oc=5"
-  },
-  {
-   "region": "UAE",
-   "date": "2026-12-16T08:00:00+00:00",
-   "auto": true,
-   "h": {
-    "en": "Gold (XAU/AED) Price Forecast in UAE: 2026, 2027 and Next 5 Years Predictions (AED per troy ounce and per gram)",
-    "zh": "Gold (XAU/AED) Price Forecast in UAE: 2026, 2027 and Next 5 Years Predictions (AED per troy ounce and per gram)"
-   },
-   "i": {
-    "en": "UAE: the dirham is pegged to the USD, so Dubai gold rates follow spot gold almost one-for-one.",
-    "zh": "阿联酋：迪拉姆与美元挂钩，迪拜金价几乎与现货同步。"
-   },
-   "s": "LiteFinance",
-   "u": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQR2J0QWIwQ080MWpCSDRfWGx6TVVEdFVNWXhUbXIzMTJUX0E0cFJkWXpSZnFUSkpGQkZOVVpIbGJCTmxaY2ZoRUVNMW5HWTVRX29NbEhpWHZfR21heUgybzd5V0phT0xYWGdqZkpzMjMtUDV2N0ljbU0tM3VjLWtOc0t6clRweFdkeExPUThIZw?oc=5"
   }
  ],
  "schemaVersion": 1,
  "lastRefresh": {
-  "at": "2026-12-19T13:38:37+08:00",
+  "at": "2026-12-20T13:31:25+08:00",
   "by": "GitHub Actions",
-  "note": "spot 3657.75; week52; model down; MYR 4.1858; kijang 2026-12-18; news 10"
+  "note": "spot 3657.75; week52; model down; MYR 4.1856; kijang 2026-12-18; news 10"
  },
  "forecasts": {
   "checked": "2026-11-12",
@@ -780,7 +786,7 @@
   ]
  },
  "model": {
-  "asOf": "2026-12-19T13:38:37+08:00",
+  "asOf": "2026-12-20T13:31:26+08:00",
   "spot": 3657.75,
   "dailyVolPct": 1.68,
   "annualVolPct": 26.6,
