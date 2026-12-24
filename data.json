@@ -1,31 +1,31 @@
 {
- "checkedAt": "2026-12-23T14:26:29+08:00",
+ "checkedAt": "2026-12-24T14:36:10+08:00",
  "spot": {
-  "usdPerOz": 3591.13,
-  "prevCloseUsdPerOz": 3595.41,
-  "at": "2026-12-23T06:26:07Z",
+  "usdPerOz": 3657.25,
+  "prevCloseUsdPerOz": 3591.13,
+  "at": "2026-12-24T06:36:09Z",
   "status": "verified",
   "source": "gold-api.com (spot XAU/USD)",
   "url": "https://gold-api.com/",
-  "prevSource": "Previous daily reading (2026-12-22)",
+  "prevSource": "Previous daily reading (2026-12-23)",
   "prevUrl": "https://gold-api.com/"
  },
  "fx": {
   "MYR": {
-   "rate": 4.1757,
+   "rate": 4.17,
    "status": "verified",
    "note": {
-    "en": "Daily reference rate from ExchangeRate-API (Wed, 23 Dec 2026).",
-    "zh": "ExchangeRate-API 每日参考汇率（Wed, 23 Dec 2026）。"
+    "en": "Daily reference rate from ExchangeRate-API (Thu, 24 Dec 2026).",
+    "zh": "ExchangeRate-API 每日参考汇率（Thu, 24 Dec 2026）。"
    },
    "url": "https://www.exchangerate-api.com/"
   },
   "HKD": {
-   "rate": 7.8337,
+   "rate": 7.8358,
    "status": "verified",
    "note": {
-    "en": "Daily reference rate from ExchangeRate-API (Wed, 23 Dec 2026).",
-    "zh": "ExchangeRate-API 每日参考汇率（Wed, 23 Dec 2026）。"
+    "en": "Daily reference rate from ExchangeRate-API (Thu, 24 Dec 2026).",
+    "zh": "ExchangeRate-API 每日参考汇率（Thu, 24 Dec 2026）。"
    },
    "url": "https://www.exchangerate-api.com/"
   },
@@ -388,15 +388,26 @@
    "v": 3591.13,
    "s": "gold-api.com (spot XAU/USD)",
    "u": "https://gold-api.com/"
+  },
+  {
+   "d": "2026-12-24",
+   "v": 3657.25,
+   "s": "gold-api.com (spot XAU/USD)",
+   "u": "https://gold-api.com/"
   }
  ],
  "week52": {
   "hi": 5318.4,
   "lo": 3515.4,
-  "src": "Yahoo Finance GC=F daily closes, to 2026-12-23",
+  "src": "Yahoo Finance GC=F daily closes, to 2026-12-24",
   "url": "https://finance.yahoo.com/quote/GC=F/history/"
  },
  "kijang": [
+  {
+   "d": "2026-12-24",
+   "sell": 16020.0,
+   "buy": 15367.0
+  },
   {
    "d": "2026-12-23",
    "sell": 15983.0,
@@ -416,11 +427,6 @@
    "d": "2026-12-18",
    "sell": 16334.0,
    "buy": 15682.0
-  },
-  {
-   "d": "2026-12-17",
-   "sell": 16264.0,
-   "buy": 15615.0
   }
  ],
  "fees": [
@@ -511,98 +517,83 @@
  ],
  "news": [
   {
-   "region": "UAE",
-   "date": "2026-12-23T05:39:38+00:00",
-   "auto": true,
-   "h": {
-    "en": "Dubai gold holds steady as global pressure builds",
-    "zh": "Dubai gold holds steady as global pressure builds"
-   },
-   "i": {
-    "en": "UAE: the dirham is pegged to the USD, so Dubai gold rates follow spot gold almost one-for-one.",
-    "zh": "阿联酋：迪拉姆与美元挂钩，迪拜金价几乎与现货同步。"
-   },
-   "s": "Gulf News",
-   "u": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNNjNfT1BkUGg3NndlUE5oa1RUb3JGbXBfSlJKUFZnZXpJNjREVEdhZWM2Rm1uVF9Nc1lCcVFiREw2ZTF4TGNVZmxtS0ZHQ1MxZEh5VjMzdlpYdGtUYW1MY3lsa29NeldaVkJISmNic1BLRVI1QXk4XzAxVzFSWHhYUnhDUVo3czlzSkRzdWVhNXpjVGM1NGYydWpCLUd5S0XSAbIBQVVfeXFMT21nM3p6M09QbHdWcXdJOGw3TGk5OTB6ZFIyaHUxWHNydEZmNEJ2eUxTcEp2WjZpQ1Q5RUdVTk9QQkNoSUNqUVVaUmJUNWtTQWE3MmUxbWlGNzU5bHRmYWUwaUgtRHZmeEEybDVaeVFMMVVTSlpqMW9QNjk1Um4xQkFaaVd5MlVkc2M3ak02WUo1OGRUZFZiQWpMRWJTT2lQdmlNdmFxam55d0NDVTg2UlVlQQ?oc=5"
-  },
-  {
-   "region": "UAE",
-   "date": "2026-12-23T05:35:19+00:00",
-   "auto": true,
-   "h": {
-    "en": "Dubai gold prices steady as investors await US inflation data",
-    "zh": "Dubai gold prices steady as investors await US inflation data"
-   },
-   "i": {
-    "en": "Inflation news: hot inflation can lift gold as a hedge, but may also raise rate-hike odds.",
-    "zh": "通胀消息：通胀偏高可提升黄金的保值需求，但也可能增加加息预期。"
-   },
-   "s": "Khaleej Times",
-   "u": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQTjlQWmctWnNvU1VPRk5HanJjdHk1cF9DRmJZbGZLcUQ2a1o4TDBWZ0hZYUFwYTdzUkV0MTJWeHFYZGs0LVMySDQxbkVRQkpWMVN0b0lQUDJIV2lRZHI2aUplbms1QnhGRGtDcTNJc2w2R29yZzlwcmY5OFFnVkI4M0FLSldFcmN4VHhEakxBNDRDX1FudkFMWTg5cFBRMkNWeE5YWG8tSkpaSWFkQWt4amRSdTJSZU3SAb8BQVVfeXFMUHp4M1BwQmNzZ1VrVHExVFVucmVLWjlWcDQ0UF9fTXF1YlNKdG9KcHNhVjVxeXlOb3R2OHNibjRGUnlsTVA2ZXgwUk8yLUl0NlU3eWxpZGtxeC1pM1BHOHN0Mjg1ekpscTJfcDF0WjJ4Q1lTR1RpVWUxTmFzLWdOWEtlbWR6SEVFcDh4THdTQkR4NHFRNWJqaG9MSWVDYmh2NHRKNWdaNGxGSld3UnJyYWpxaXB0eXVzOUpBUkdhWHM?oc=5"
-  },
-  {
    "region": "US",
-   "date": "2026-12-23T02:20:45+00:00",
+   "date": "2026-12-24T05:04:47+00:00",
    "auto": true,
    "h": {
-    "en": "Gold prices hold near recent lows as oil surge fuels inflation, Fed rate concerns",
-    "zh": "Gold prices hold near recent lows as oil surge fuels inflation, Fed rate concerns"
-   },
-   "i": {
-    "en": "Interest-rate news: higher US rates or yields usually weigh on gold; lower ones tend to support it.",
-    "zh": "利率消息：美国利率或收益率上升通常压制金价，下降则往往利好金价。"
-   },
-   "s": "Investing.com",
-   "u": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOOUJPZ0lUZ2NnMmVLT1VKWndtUllvM0EwbmEyR0d1VEpkZ1RDcUZEOE1XUGlwakltQVN4TzNxNmY0WW11ek5QeTF6OHhXVzZiYmlLTllhdzBvengtVmlxdURLX05WTDNNd2VSckdVNzlXWGdPeTBCSzExN2NDUWhuek5Kal9kZmVvUEFZbndLLXdZSkZiT1oxR2dLYTdBVkdVZ3NZdnVMUjl1ZEk3YkVrZXFHR3d2SGlGQVB5RWlTSEZYNE1LM0hGaTJSWHFaaGJXbVE?oc=5"
-  },
-  {
-   "region": "Malaysia",
-   "date": "2026-12-23T01:54:27+00:00",
-   "auto": true,
-   "h": {
-    "en": "Gold holds three-day drop as higher oil fans inflation risks",
-    "zh": "Gold holds three-day drop as higher oil fans inflation risks"
+    "en": "Gold price falls as US rate-hike bets persist despite soft inflation data",
+    "zh": "Gold price falls as US rate-hike bets persist despite soft inflation data"
    },
    "i": {
     "en": "Inflation news: hot inflation can lift gold as a hedge, but may also raise rate-hike odds.",
     "zh": "通胀消息：通胀偏高可提升黄金的保值需求，但也可能增加加息预期。"
    },
-   "s": "The Edge Malaysia",
-   "u": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFB5YmZiMV9tSXNFNmgweWo4OGpUTFQ5aXBrcmo5U2NPOWR4QzAzTnlDZTZIVnVXaFEyOTZVYThLenBMbm1hZ0hTbWZ6RF91Smpu?oc=5"
+   "s": "Mining.com",
+   "u": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQSWVtLV9McUhvTGxSc2xiSWoteTJoOU1UZEE5Qmttb2hNTlh0SEFLdVV1Q3pEWHl5ZjZmN01Va1Q0UUpTNkI4SGhDSkZvNkkyYUI4V19qZ25jbC1Qd2xqcFpqVE5aY3l3Sksxa0hlZGkyYWF2UmZaSmROa0VzZVo0ZFFoTFJpNkVTUUFlRXctbHFkWVUwTHgzY29yUlZKeTQ0V2lj?oc=5"
   },
   {
-   "region": "Malaysia",
-   "date": "2026-12-23T01:06:45+00:00",
+   "region": "UAE",
+   "date": "2026-12-24T04:21:33+00:00",
    "auto": true,
    "h": {
-    "en": "Ringgit opens higher against US dollar, major currencies",
-    "zh": "Ringgit opens higher against US dollar, major currencies"
-   },
-   "i": {
-    "en": "US dollar news: a stronger dollar usually makes gold cheaper in USD and dearer in other currencies.",
-    "zh": "美元消息：美元走强通常压低以美元计的金价，并推高以其他货币计的金价。"
-   },
-   "s": "NST Online",
-   "u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQZU1HZUtXam1RY3BMOTRNN1oxRDdFMHUxWDR2XzBYbGR0OEdUNWdWVGU5QmxjOFlSTTh4alhEWlRpdVZsQ2MzeXZXWDV6a3kyMmEtZ0Q1eDlyZjNBSk5pZFZzb3hUNmlwVGJNcE1aa1dNZE9ianluN3BXWWhtbU94a3R0VXpKWkRDRjZSWnFXQzZZa1l1c3NVNFhKVWVDR3JYa21BS1Z5dDdDQnpIOFVuTtIBtgFBVV95cUxPWlB6bjVhOVVwN3NhX282YUlrdUJ2S250RTJuOGxUWDhRTjRsM0otUTZ3cEdqTnprN1dRU1luTnBKVTVkRm1maDVpMHA3ZW1INmF3VzVHUDRZdlEzR3VyQnphRko2dWxPOW5KUG01YU12UkRNODFwYkFjcU9NWWI2bC1pOVBVRGdFX2hkc1Y4YVpUbGFRVmlLWlNVaU1kWDhWR2RtUWdab3V3bmVnYU5NV1NjZkZGZw?oc=5"
-  },
-  {
-   "region": "Global",
-   "date": "2026-12-23T00:56:15+00:00",
-   "auto": true,
-   "h": {
-    "en": "Why nations are bringing their gold home",
-    "zh": "Why nations are bringing their gold home"
+    "en": "Gold Rate Today in Bangalore, 24 Dec 2026 - Live 18K, 22K & 24K Gold Prices",
+    "zh": "Gold Rate Today in Bangalore, 24 Dec 2026 - Live 18K, 22K & 24K Gold Prices"
    },
    "i": {
     "en": "Check the article for how this affects supply, demand, the dollar or interest rates.",
     "zh": "请查看原文，了解其对供需、美元或利率的影响。"
    },
-   "s": "Mining.com.au",
-   "u": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9JQUR4a1RjVkZJRHM1QkFJSndhNzdlZ0lCVVoxSFR2TGdjdGlXX2FJek1zaUxzYVczUnpWaHZQTXJXUERaRHZSd29fMTRDZUhEUFE?oc=5"
+   "s": "Kotak Neo",
+   "u": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBIS3F4MDVZR0tIVWlxMVltN080VkdVODBxWk9NTnp2Z2t6ODdyZ2ktSWNjM2RFSWIwWGU5UmZONnVZR1A3MUE5MG55aW5PNkpTRlJyTmVJZlItcmxaUlN4MFFYMVo4X3lFb0lrOWVMdUtnaWs?oc=5"
+  },
+  {
+   "region": "US",
+   "date": "2026-12-24T01:46:34+00:00",
+   "auto": true,
+   "h": {
+    "en": "Gold Holds Near US$3,620 As Traders Assess Fed Rate Outlook",
+    "zh": "Gold Holds Near US$3,620 As Traders Assess Fed Rate Outlook"
+   },
+   "i": {
+    "en": "Interest-rate news: higher US rates or yields usually weigh on gold; lower ones tend to support it.",
+    "zh": "利率消息：美国利率或收益率上升通常压制金价，下降则往往利好金价。"
+   },
+   "s": "BusinessToday Malaysia",
+   "u": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNdzN3Y1RtdlYyVFBxYUZ5NlpNRnBLd0VQd0JxU01MSi1UM1FqVGNCVjBEN1EyVFhWQkIyWENGaHBrVjE3UVVDNTM1ZXlCWHRXb1pOZEF4eHE5ZnRpTGUxeHFJci1VcUtYZGlJNVhxQ2RnUkI3TFB0YlkydVp0Y05lc0FhSnFZTFdhTnVUTWlZTV9hd2U2WlRtQTN1V0FfVEdISHBQbA?oc=5"
+  },
+  {
+   "region": "Malaysia",
+   "date": "2026-12-24T01:14:19+00:00",
+   "auto": true,
+   "h": {
+    "en": "Gold subdued as US inflation data fuels Fed rate hike bets",
+    "zh": "Gold subdued as US inflation data fuels Fed rate hike bets"
+   },
+   "i": {
+    "en": "Interest-rate news: higher US rates or yields usually weigh on gold; lower ones tend to support it.",
+    "zh": "利率消息：美国利率或收益率上升通常压制金价，下降则往往利好金价。"
+   },
+   "s": "The Edge Malaysia",
+   "u": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBOUzhSOUlMdnAtSnhfWTdEUVNUWldPR1V3SGVnNFNzTkxqbDYtaXd1Rk1QRlZ2UUw4Zk1RcmhZd1E3TTcwUjZSaTRjMGJxNnFB?oc=5"
+  },
+  {
+   "region": "Malaysia",
+   "date": "2026-12-24T00:57:34+00:00",
+   "auto": true,
+   "h": {
+    "en": "CITIC Securities: Gold Prices Rebound from Lows; Emphasize Comprehensive Allocation Opportunities in the Gold Sector",
+    "zh": "CITIC Securities: Gold Prices Rebound from Lows; Emphasize Comprehensive Allocation Opportunities in the Gold Sector"
+   },
+   "i": {
+    "en": "Check the article for how this affects supply, demand, the dollar or interest rates.",
+    "zh": "请查看原文，了解其对供需、美元或利率的影响。"
+   },
+   "s": "Moomoo",
+   "u": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOLXZva3RRTDFLM243MF9lY1lSTmttT1lkdVZEc2RldGpxaEwxRXZvSFZDVVh3WXZiajg2czVyelZEQndMWGhzalIxV1NreHotYTdYMjRSOWwwODJDTnZFOURPaGM0MVZJbnp5bEVJanlRZDBSdW5odlppZHJqZTRTQjVEd3FsUE5SdU1CQ3VNZGZub3dqcWV6YzJBMHRaRlliT1dSRnhTZEljd2dYTU9aVTU0Q2RJVzBJMm9uX0x0Z3Q0ZTQ?oc=5"
   },
   {
    "region": "Global",
-   "date": "2026-12-23T00:31:06+00:00",
+   "date": "2026-12-23T18:27:25+00:00",
    "auto": true,
    "h": {
     "en": "Gold 2027 outlook: can XAU/USD regain its shine?",
@@ -616,19 +607,19 @@
    "u": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQb2RrVnMyRHZXcU9Ud3Vhd2hucmZIa1U3SUJQYnB1Z3o2ZFhLWEp4UVctdXdZUFg1VHg2bXljbGI1WFpfYUJ3RERhZ2htMlBGS2lFcTRjNDF4LWxDblFudHJYVUdoM2Q2eV9ISW5iaVBJdElVWTVJTkNaX1BrQ2t0YXQwckhQcVB0WVBRUFFpNTQxcnhHZ3FaTlpR?oc=5"
   },
   {
-   "region": "US",
-   "date": "2026-12-22T19:42:37+00:00",
+   "region": "Hong Kong",
+   "date": "2026-12-23T14:18:04+00:00",
    "auto": true,
    "h": {
-    "en": "Gold hits more than three-week low as energy-driven inflation fears lift yields",
-    "zh": "Gold hits more than three-week low as energy-driven inflation fears lift yields"
+    "en": "Hong Kong to launch gold, precious metals insurance pool",
+    "zh": "Hong Kong to launch gold, precious metals insurance pool"
    },
    "i": {
-    "en": "Interest-rate news: higher US rates or yields usually weigh on gold; lower ones tend to support it.",
-    "zh": "利率消息：美国利率或收益率上升通常压制金价，下降则往往利好金价。"
+    "en": "Hong Kong: the HKD is pegged to the USD, so local gold tracks spot; demand from mainland China also matters.",
+    "zh": "香港：港元与美元挂钩，本地金价跟随现货；内地需求也有影响。"
    },
-   "s": "Reuters",
-   "u": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPaGZqSGY4T3pzcTlKdWZsbHE5S3hvY1ZHaWcxQzdBZUoyZVoyTC04aWVsUXk4cVNkeld1TklNWHdpenJpVTdfN0tmS3J2Unh0UEcwMXhBUTE1ZS04WnlBVTVkWkZSQndlSmc3eW4zOWFwZ3FVZy1mY2NYVkxXam9TRjRwTzJ1V01WZHR0Wk1mU1d1V3lWRXFDU2pGNFZjaXppMEZUX1dpUQ?oc=5"
+   "s": "Business Insurance",
+   "u": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPcmZWTTNtSnVxSVhJSTByQUVENXg5ZzkzZkFnUG1rZEZPd3BmSlZSUkU0d2Yyb3VDN1hEU1R6M3dWTG5pMXdwRGxKeHJvRGMxVDllU1VjOTFMY3pkakU3OVljWTFURkZfV1lBQjV3ekxTM1JKdHlXVjBDU2w1em9JVm5CbGJnaWhqRlU4ckNOMzI5UWZ1?oc=5"
   },
   {
    "region": "Hong Kong",
@@ -646,26 +637,41 @@
    "u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPVkd0YndCc3VYb2xUYkZCX1Y3N1Z5Z3VnYk1ONWJ3akJOLU9XNXpjZk1TWUFXdV83ZmxLMGhhMnp4aW4tYXVhcTlUVExlTTVCc18weDFPNzJNRlRXUThzY3pCMlRyTVQ0MGEtYWRxR1pucFl0aVRkR1BwWGxtNXp1S0VVSkluTWVTek9uU3hxN0Vic1dvX3hoR0xqQjk2N3lON0pmTDh5SUpaUzFzZzREbVZTVE1ZWWdEMTQtSzhHTlpudw?oc=5"
   },
   {
-   "region": "Hong Kong",
-   "date": "2026-12-22T12:00:00+00:00",
+   "region": "UAE",
+   "date": "2026-12-22T05:48:07+00:00",
    "auto": true,
    "h": {
-    "en": "FROM THE PRINT ISSUE: Hong Kong goes for gold as sports dispute hub, but enforcement gap looms",
-    "zh": "FROM THE PRINT ISSUE: Hong Kong goes for gold as sports dispute hub, but enforcement gap looms"
+    "en": "Dubai gold prices drop to its lowest in three weeks as investors weigh on US data",
+    "zh": "Dubai gold prices drop to its lowest in three weeks as investors weigh on US data"
    },
    "i": {
-    "en": "Hong Kong: the HKD is pegged to the USD, so local gold tracks spot; demand from mainland China also matters.",
-    "zh": "香港：港元与美元挂钩，本地金价跟随现货；内地需求也有影响。"
+    "en": "UAE: the dirham is pegged to the USD, so Dubai gold rates follow spot gold almost one-for-one.",
+    "zh": "阿联酋：迪拉姆与美元挂钩，迪拜金价几乎与现货同步。"
    },
-   "s": "| Asian Legal Business",
-   "u": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQZjJ1YW55cDN1UGV1NjVpRlJBRDBFNWlUbUR4RkRUQXd3a1VmeWJXMF9SMDRLM001QVdscU9FU2x5ZHhFMnhodUllYlZIUm1HMnlVXzhqdHRMRl9fZTFweE5VaDhDR3BEa1M2Nm0tb1kzN3VfQ2liOFkzcEMxaG9vVEZJV25xOGJFbFpQUzB3RHJra2VoRS11ejFWcFExOG16bFg1aUxCSDU4OHZoM2ZqY0xUMHpKWVk?oc=5"
+   "s": "Khaleej Times",
+   "u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPa2pSVV9jYTVrVnJHVjl6OXYwcXpQbVMxazE3a2pTcU54NHVlYTBSNlowTktkdEdEc2d6RVZqODJiVG14M24xNDZGd3VSSjhmeE1QNllKRXRJaHpaSjFDVC1CdndoQ0h2djN3LUJvNVRqVnZBYlVmOWw4dnRuUTFJZC12bFNTUElGcDVLZXM1bHFUR2QxZEVNUFBqa2lhaU0zZlHSAaoBQVVfeXFMTndkcFRYX250TjNMSWd3MG5SenVtZGE0eEhBa2pFSGJPZTViaXVlbDZOMHIzb0YydzBKZENGbGU4TkRuSTJ6VmhTaGVUVHF6SVRNSmM1dExrUTZJZ1llX25rbkx3dHRkMVRVNzJwdzE5ekU5X2pJbExIY3duaFM0bFhUNXZ6bHI5UFlZSWNpXzI2d0dsMXFUbnFNMmVxQ1ZaemZfXzcxLUZaM3c?oc=5"
+  },
+  {
+   "region": "Global",
+   "date": "2026-12-22T02:06:00+00:00",
+   "auto": true,
+   "h": {
+    "en": "Gold rebalancing by central banks remains a key risk: Standard Chartered",
+    "zh": "Gold rebalancing by central banks remains a key risk: Standard Chartered"
+   },
+   "i": {
+    "en": "Central-bank demand is a longer-term support for gold; it rarely moves daily prices on its own.",
+    "zh": "央行需求是金价的长期支撑因素，单独很少左右日内价格。"
+   },
+   "s": "CNBC",
+   "u": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPUFRDWlc3eWdHamxvNDVkeFdnZzdhNHpISmo1U2RFU2k1UzlPSFVqa3lmRTlCZVVDVVM0bkRVUUZabF9vMkM3QkNzR0dPVEtMQkYwNlNaZkpCUkpiOU5qRGtPYzItbmVwZ3Z4WjRUamd5YUFmOEZ6ZTFUenJBeVNwTVN0TFBEUldsUlMzTDlIMXhjT2lhRXV6SkdTcjlERm5yQ1ZtMlB4TUltQQ?oc=5"
   }
  ],
  "schemaVersion": 1,
  "lastRefresh": {
-  "at": "2026-12-23T14:26:29+08:00",
+  "at": "2026-12-24T14:36:10+08:00",
   "by": "GitHub Actions",
-  "note": "spot 3591.13; week52; model down; MYR 4.1757; kijang 2026-12-23; news 10"
+  "note": "spot 3657.25; week52; model down; MYR 4.1700; kijang 2026-12-24; news 10"
  },
  "forecasts": {
   "checked": "2026-11-12",
@@ -804,35 +810,35 @@
   ]
  },
  "model": {
-  "asOf": "2026-12-23T14:26:29+08:00",
-  "spot": 3591.13,
-  "dailyVolPct": 1.62,
-  "annualVolPct": 25.7,
-  "ma20": 3695.3,
-  "ma50": 3858.85,
-  "ret20Pct": 1.29,
+  "asOf": "2026-12-24T14:36:10+08:00",
+  "spot": 3657.25,
+  "dailyVolPct": 1.64,
+  "annualVolPct": 26.0,
+  "ma20": 3702.83,
+  "ma50": 3850.42,
+  "ret20Pct": 3.96,
   "trend": "down",
   "horizons": [
    {
     "days": 1,
-    "lo68": 3533.43,
-    "hi68": 3649.77,
-    "lo95": 3478.91,
-    "hi95": 3706.97
+    "lo68": 3597.88,
+    "hi68": 3717.6,
+    "lo95": 3541.79,
+    "hi95": 3776.48
    },
    {
     "days": 5,
-    "lo68": 3463.39,
-    "hi68": 3723.59,
-    "lo95": 3345.03,
-    "hi95": 3855.34
+    "lo68": 3525.82,
+    "hi68": 3793.58,
+    "lo95": 3404.09,
+    "hi95": 3929.23
    },
    {
     "days": 21,
-    "lo68": 3334.21,
-    "hi68": 3867.84,
-    "lo95": 3104.89,
-    "hi95": 4153.52
+    "lo68": 3392.98,
+    "hi68": 3942.11,
+    "lo95": 3157.26,
+    "hi95": 4236.42
    }
   ],
   "method": "60-day volatility of COMEX gold daily closes (Yahoo Finance GC=F); ranges centred on today's spot with no assumed direction",
