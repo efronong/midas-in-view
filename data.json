@@ -1,31 +1,31 @@
 {
- "checkedAt": "2026-12-25T14:49:58+08:00",
+ "checkedAt": "2026-12-26T14:30:34+08:00",
  "spot": {
   "usdPerOz": 3636.99,
-  "prevCloseUsdPerOz": 3657.25,
-  "at": "2026-12-25T06:49:41Z",
+  "prevCloseUsdPerOz": 3636.99,
+  "at": "2026-12-26T06:30:13Z",
   "status": "verified",
   "source": "gold-api.com (spot XAU/USD)",
   "url": "https://gold-api.com/",
-  "prevSource": "Previous daily reading (2026-12-24)",
+  "prevSource": "Previous daily reading (2026-12-25)",
   "prevUrl": "https://gold-api.com/"
  },
  "fx": {
   "MYR": {
-   "rate": 4.1588,
+   "rate": 4.1585,
    "status": "verified",
    "note": {
-    "en": "Daily reference rate from ExchangeRate-API (Fri, 25 Dec 2026).",
-    "zh": "ExchangeRate-API 每日参考汇率（Fri, 25 Dec 2026）。"
+    "en": "Daily reference rate from ExchangeRate-API (Sat, 26 Dec 2026).",
+    "zh": "ExchangeRate-API 每日参考汇率（Sat, 26 Dec 2026）。"
    },
    "url": "https://www.exchangerate-api.com/"
   },
   "HKD": {
-   "rate": 7.8381,
+   "rate": 7.8382,
    "status": "verified",
    "note": {
-    "en": "Daily reference rate from ExchangeRate-API (Fri, 25 Dec 2026).",
-    "zh": "ExchangeRate-API 每日参考汇率（Fri, 25 Dec 2026）。"
+    "en": "Daily reference rate from ExchangeRate-API (Sat, 26 Dec 2026).",
+    "zh": "ExchangeRate-API 每日参考汇率（Sat, 26 Dec 2026）。"
    },
    "url": "https://www.exchangerate-api.com/"
   },
@@ -400,6 +400,12 @@
    "v": 3636.99,
    "s": "gold-api.com (spot XAU/USD)",
    "u": "https://gold-api.com/"
+  },
+  {
+   "d": "2026-12-26",
+   "v": 3636.99,
+   "s": "gold-api.com (spot XAU/USD)",
+   "u": "https://gold-api.com/"
   }
  ],
  "week52": {
@@ -523,34 +529,64 @@
  ],
  "news": [
   {
-   "region": "Malaysia",
-   "date": "2026-12-25T03:58:45+00:00",
+   "region": "UAE",
+   "date": "2026-12-26T02:30:47+00:00",
    "auto": true,
    "h": {
-    "en": "Malaysia's egg industry turns a corner as oversupply eases [WATCH]",
-    "zh": "Malaysia's egg industry turns a corner as oversupply eases [WATCH]"
+    "en": "Gold Rate Today in Bangalore, 26 Dec 2026 - Live 18K, 22K & 24K Gold Prices",
+    "zh": "Gold Rate Today in Bangalore, 26 Dec 2026 - Live 18K, 22K & 24K Gold Prices"
    },
    "i": {
-    "en": "Ringgit news: a stronger ringgit makes gold slightly cheaper in RM, even if USD gold is flat.",
-    "zh": "马币消息：即使美元金价不变，马币走强也会使以令吉计的金价略降。"
+    "en": "Check the article for how this affects supply, demand, the dollar or interest rates.",
+    "zh": "请查看原文，了解其对供需、美元或利率的影响。"
    },
-   "s": "NST Online",
-   "u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQQmk5NGkxZFlUSEFOM0puamRFZkN4bG5uX0NzY3hqRjFYQ3gxcVJZbFN0WlVqUFdjaTdlTWJieXFSUm5rUnNFSnVVZzRjSmNIaWNBR00tdWZRR3Z3OFNRTmFPUG1sQTYwZHhpYzJXSy1QZzR4bkJiVjJoOFdSX1ZjTnpFaXVsblZ4YlA4a2JjenQwOWpDVEdwUVFrMXZLUko1LTVvY2lVM29Lc0RX0gG6AUFVX3lxTE42eUpHUG1JdmxhRWtCRHdhWkg4bXVHcXdQZExjaXRMOW44ODBtUGdreWk2TFpjdEFfbG5OTnB3amV0R19SQlQzdFU3S01RVjMyUFR5ekNtdm8wSF8tdWFrb2lxNE5WTkkzQ0tMUVpBeWV3OXdNbjFvSVBIY0ZwdTRyZmI5ZmZkT0hTZnc5QmpfXzBfMFNub29saER5U0dPdTRFM204QUZNODN4WjJLRG9wNnVDNG0weEVzZw?oc=5"
+   "s": "Kotak Neo",
+   "u": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBIS3F4MDVZR0tIVWlxMVltN080VkdVODBxWk9NTnp2Z2t6ODdyZ2ktSWNjM2RFSWIwWGU5UmZONnVZR1A3MUE5MG55aW5PNkpTRlJyTmVJZlItcmxaUlN4MFFYMVo4X3lFb0lrOWVMdUtnaWs?oc=5"
   },
   {
-   "region": "UAE",
-   "date": "2026-12-25T03:50:52+00:00",
+   "region": "Malaysia",
+   "date": "2026-12-26T01:39:16+00:00",
    "auto": true,
    "h": {
-    "en": "UAE gold: Prices head for worst year since 2013, will 2027 bring more relief?",
-    "zh": "UAE gold: Prices head for worst year since 2013, will 2027 bring more relief?"
+    "en": "China’s lab-grown diamond boom, fading demand squeeze global industry",
+    "zh": "China’s lab-grown diamond boom, fading demand squeeze global industry"
    },
    "i": {
-    "en": "UAE: the dirham is pegged to the USD, so Dubai gold rates follow spot gold almost one-for-one.",
-    "zh": "阿联酋：迪拉姆与美元挂钩，迪拜金价几乎与现货同步。"
+    "en": "Check the article for how this affects supply, demand, the dollar or interest rates.",
+    "zh": "请查看原文，了解其对供需、美元或利率的影响。"
    },
-   "s": "Gulf News",
-   "u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOR1VuTHNITE9wTEZqUlZrTzdoVndLbjZqaGdLd2hzdjFJczlqeEFXcnYyMklIZHpNRHZEV0lLOTQtZnN6aThxU1hYWDBkTjF6N2E1Mkt6Yl9nTE5hVWJwTEhFRlBCM2hTR3BfdU9YY05qeFNIWHN6THpHc0ZSMG1JME5aaERIdkVlWFlaTTRjclZwNjY1S21Idmg3LXVfeHgzUjlhbXF4RWZaM3JrOU9JMWVrc0FZQXY5RXBmLVdqbHByQdIB1AFBVV95cUxQTkpIUFhOZkhNakpSTlVjbUk4THdQRVZkek00QlE4NkhDU1d4SVIzR2ktQnlZYmZOZGdqT3NNXzYyVG5EMnNJclJxU3kySDZwa084UXJZM2hCdnJDSmN5SHl4ejVfVUdBZXM4RzdIUlNtUXpjOHBsVDZRZnBQMEY1dEJzZE9RTnJKem9HNjJmTndyZGFCQm1SanRBdmtZQTF6cHlxRXA2TU9mcGNCNmdackZsdlFPdDJvY3VxWURQNkhHUV9wRFdkMWxDa2FHc0Iyek1vTQ?oc=5"
+   "s": "Free Malaysia Today",
+   "u": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQSXBBcnNwdkY2alB4SndsTktzWHk3Um1aY0FOQ2tQWEZ5N0dnN09DbTJyTllQcGpsSnZkQ0NscUlqY1V3b3ZGemNsV01kVEJvaHB4X3pJSDhHczd5WGhKS2N2S184SmpZT1dQV0EtdFcyYUxuN3RYS2FKaWJMb3lNMTNyZ0lGOUZ1c2gyYzNab01pV191c0ZQNTZoNDFscmtFRXNkc2Z3ZjRZMXEta2dzYVkyd0NjbG9KSV9rQ1VWUnFIcnY2TFNScUFuWQ?oc=5"
+  },
+  {
+   "region": "Global",
+   "date": "2026-12-25T22:00:45+00:00",
+   "auto": true,
+   "h": {
+    "en": "Gold 2027 outlook: can XAU/USD regain its shine?",
+    "zh": "Gold 2027 outlook: can XAU/USD regain its shine?"
+   },
+   "i": {
+    "en": "US dollar news: a stronger dollar usually makes gold cheaper in USD and dearer in other currencies.",
+    "zh": "美元消息：美元走强通常压低以美元计的金价，并推高以其他货币计的金价。"
+   },
+   "s": "www.stonex.com",
+   "u": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQb2RrVnMyRHZXcU9Ud3Vhd2hucmZIa1U3SUJQYnB1Z3o2ZFhLWEp4UVctdXdZUFg1VHg2bXljbGI1WFpfYUJ3RERhZ2htMlBGS2lFcTRjNDF4LWxDblFudHJYVUdoM2Q2eV9ISW5iaVBJdElVWTVJTkNaX1BrQ2t0YXQwckhQcVB0WVBRUFFpNTQxcnhHZ3FaTlpR?oc=5"
+  },
+  {
+   "region": "US",
+   "date": "2026-12-25T13:18:00+00:00",
+   "auto": true,
+   "h": {
+    "en": "No more glitter: Gold to suffer third straight weekly loss on Fed rate hike concerns",
+    "zh": "No more glitter: Gold to suffer third straight weekly loss on Fed rate hike concerns"
+   },
+   "i": {
+    "en": "Interest-rate news: higher US rates or yields usually weigh on gold; lower ones tend to support it.",
+    "zh": "利率消息：美国利率或收益率上升通常压制金价，下降则往往利好金价。"
+   },
+   "s": "The Star",
+   "u": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPcDRmWEdTTEE0cXNGQ0t4NExuZDExX1dlZU9fTVpSejdhQk9vcnVadlVpV2ZBeU9PQXBhdzE2RFFvTmpieU56ZHFpUXNtcVpkSWJ3Z3NqV0FwYm4tTHZtUUktX1RzZTd5bmJDMkFRbHZkU2U4dDVMTzNaQ3ItbDNFSHM4MW5qQ1ZVTklXek1YQ2NPYlA0YmV5VXMyVWduTjNnOHFabWpoTjRUWkN0UTFqcndvV1JyN2Z5eFVBVENHX2tBWjhiVFMyaW9Oek5qQi0xWkJ6N1pZQXZXU19hcXVzMQ?oc=5"
   },
   {
    "region": "Global",
@@ -568,19 +604,34 @@
    "u": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1YZ3Ryd0lCZHp1UXFHUTljMHY5TGY3Q2xhVl9HcVlUWV85WlpwTjk2T3loWmZlT0NPVkpZYnR2V2k4VXdYa3VRZ2RfVnVHTUZvd2lrWnMxU1M3MEFzQXV6Y25IZTdwcG1Pa0ZyRUZPNjZ6SnRVWHc?oc=5"
   },
   {
-   "region": "US",
-   "date": "2026-12-24T20:36:58+00:00",
+   "region": "UAE",
+   "date": "2026-12-24T16:03:00+00:00",
    "auto": true,
    "h": {
-    "en": "No precious metals market report on Friday, Dec 25",
-    "zh": "No precious metals market report on Friday, Dec 25"
+    "en": "Gold Rate in UAE Today Slips AED 0.25 to AED 438.25",
+    "zh": "Gold Rate in UAE Today Slips AED 0.25 to AED 438.25"
    },
    "i": {
-    "en": "Check the article for how this affects supply, demand, the dollar or interest rates.",
-    "zh": "请查看原文，了解其对供需、美元或利率的影响。"
+    "en": "UAE: the dirham is pegged to the USD, so Dubai gold rates follow spot gold almost one-for-one.",
+    "zh": "阿联酋：迪拉姆与美元挂钩，迪拜金价几乎与现货同步。"
    },
-   "s": "Reuters",
-   "u": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNMm9VQ2lwUVVmdXVrd0h5V0F0aHh0LWVPVjN2S1ljN0pTMVNBdy04YTFiNXpZcDVOVERVbDhqME5qSjkzY2FQQjl2MzEtRFE1ZHJrVllWdGxHWXVFOG9jYmJadVlqM28yeUVFcEhycHZWQzhxaWRpdkxLcTRsSzQtOGdsakZaXzNpdVc3S0tsRGxFNEpqZ1pWODRkU1o2bTZKeFhFbk5oaV9IcW1qY25z?oc=5"
+   "s": "Markets.com",
+   "u": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9QV0hWRUxTbHhlSjVQdjdQQjltcFRnT1dVQWhHbmhESTVielozWVlDSzIyNUtfN0NyS1FsMnE1SG1peUxTX1VZVzJMLTlKZkZ5LUVHa2xPTHJGMnV6MExpT1hxX0V2LWliVkRmTDE4V0JId3ly?oc=5"
+  },
+  {
+   "region": "Hong Kong",
+   "date": "2026-12-24T11:42:00+00:00",
+   "auto": true,
+   "h": {
+    "en": "​​​​​​​Laos seeks wider access to Hong Kong’s food market",
+    "zh": "​​​​​​​Laos seeks wider access to Hong Kong’s food market"
+   },
+   "i": {
+    "en": "Hong Kong: the HKD is pegged to the USD, so local gold tracks spot; demand from mainland China also matters.",
+    "zh": "香港：港元与美元挂钩，本地金价跟随现货；内地需求也有影响。"
+   },
+   "s": "The Star",
+   "u": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPTXJleU4yX0RrM2tPU2pYY3Vfa2VPOGZDamJXYlJCLVE0Yk5WNlFOQmRHYWV2SThCNzZLdDBCNnFpUG9rTlFqcGFOR0lobExXSmtQYUdIamV2S21hQmZhX0V1RWxmWElmYjhsM0FfMGNNQ0hQa2lpUTZXMDFmNS0tYkVYa25JN091OG5vV3E4NTFOdnJHMi1UWm9fZU1wUmdIeTVhNTU1aVJ2Um5PQm9ZdmNB?oc=5"
   },
   {
    "region": "Malaysia",
@@ -626,58 +677,13 @@
    },
    "s": "TradingView",
    "u": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBGMm5raGdQdUVKUTFfRkhGU2FmdEdkZTdiVUNfYkx0TkZFaktQVE9iOHBlRmVxRnhWdzFwbnRHQ3NIbmJzdlhCWDE2ZmR5YUE0aWJrQnlrOV9ydkJmakkxbFFTaVJtajhTeHZMVGNRM3hGbm9DOURN?oc=5"
-  },
-  {
-   "region": "UAE",
-   "date": "2026-12-23T16:03:00+00:00",
-   "auto": true,
-   "h": {
-    "en": "Gold Rate in UAE Today Holds at AED 434.75 After US PCE",
-    "zh": "Gold Rate in UAE Today Holds at AED 434.75 After US PCE"
-   },
-   "i": {
-    "en": "Inflation news: hot inflation can lift gold as a hedge, but may also raise rate-hike odds.",
-    "zh": "通胀消息：通胀偏高可提升黄金的保值需求，但也可能增加加息预期。"
-   },
-   "s": "Markets.com",
-   "u": "https://news.google.com/rss/articles/CBMidEFVX3lxTE0tZ0RjWnZqR292SXBKYXVvVGxFMUY3ZUtfUzBlellLY0N5MHJJckFLZUJldmZ4UzFfTzRqaUVrd01oWDhIOFlXSW56Wk50a2p0d2E4LXJRVGZqRENTM0RZRGNKM1RYZVJaUnllanhTQlpPN0Ut?oc=5"
-  },
-  {
-   "region": "Global",
-   "date": "2026-12-23T01:01:57+00:00",
-   "auto": true,
-   "h": {
-    "en": "Why nations are bringing their gold home",
-    "zh": "Why nations are bringing their gold home"
-   },
-   "i": {
-    "en": "Check the article for how this affects supply, demand, the dollar or interest rates.",
-    "zh": "请查看原文，了解其对供需、美元或利率的影响。"
-   },
-   "s": "Mining.com.au",
-   "u": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9JQUR4a1RjVkZJRHM1QkFJSndhNzdlZ0lCVVoxSFR2TGdjdGlXX2FJek1zaUxzYVczUnpWaHZQTXJXUERaRHZSd29fMTRDZUhEUFE?oc=5"
-  },
-  {
-   "region": "Hong Kong",
-   "date": "2026-12-22T14:26:02+00:00",
-   "auto": true,
-   "h": {
-    "en": "Hong Kong launches gold and specie co-insurance pool",
-    "zh": "Hong Kong launches gold and specie co-insurance pool"
-   },
-   "i": {
-    "en": "Hong Kong: the HKD is pegged to the USD, so local gold tracks spot; demand from mainland China also matters.",
-    "zh": "香港：港元与美元挂钩，本地金价跟随现货；内地需求也有影响。"
-   },
-   "s": "Insurance Business",
-   "u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPVkd0YndCc3VYb2xUYkZCX1Y3N1Z5Z3VnYk1ONWJ3akJOLU9XNXpjZk1TWUFXdV83ZmxLMGhhMnp4aW4tYXVhcTlUVExlTTVCc18weDFPNzJNRlRXUThzY3pCMlRyTVQ0MGEtYWRxR1pucFl0aVRkR1BwWGxtNXp1S0VVSkluTWVTek9uU3hxN0Vic1dvX3hoR0xqQjk2N3lON0pmTDh5SUpaUzFzZzREbVZTVE1ZWWdEMTQtSzhHTlpudw?oc=5"
   }
  ],
  "schemaVersion": 1,
  "lastRefresh": {
-  "at": "2026-12-25T14:49:58+08:00",
+  "at": "2026-12-26T14:30:34+08:00",
   "by": "GitHub Actions",
-  "note": "spot 3636.99; week52; model down; MYR 4.1588; kijang 2026-12-24; news 10"
+  "note": "spot 3636.99; week52; model down; MYR 4.1585; kijang 2026-12-24; news 10"
  },
  "forecasts": {
   "checked": "2026-11-12",
@@ -816,7 +822,7 @@
   ]
  },
  "model": {
-  "asOf": "2026-12-25T14:49:58+08:00",
+  "asOf": "2026-12-26T14:30:34+08:00",
   "spot": 3636.99,
   "dailyVolPct": 1.63,
   "annualVolPct": 25.8,
