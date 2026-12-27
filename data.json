@@ -1,13 +1,13 @@
 {
- "checkedAt": "2026-12-26T14:30:34+08:00",
+ "checkedAt": "2026-12-27T14:21:45+08:00",
  "spot": {
   "usdPerOz": 3636.99,
   "prevCloseUsdPerOz": 3636.99,
-  "at": "2026-12-26T06:30:13Z",
+  "at": "2026-12-27T06:21:15Z",
   "status": "verified",
   "source": "gold-api.com (spot XAU/USD)",
   "url": "https://gold-api.com/",
-  "prevSource": "Previous daily reading (2026-12-25)",
+  "prevSource": "Previous daily reading (2026-12-26)",
   "prevUrl": "https://gold-api.com/"
  },
  "fx": {
@@ -15,8 +15,8 @@
    "rate": 4.1585,
    "status": "verified",
    "note": {
-    "en": "Daily reference rate from ExchangeRate-API (Sat, 26 Dec 2026).",
-    "zh": "ExchangeRate-API 每日参考汇率（Sat, 26 Dec 2026）。"
+    "en": "Daily reference rate from ExchangeRate-API (Sun, 27 Dec 2026).",
+    "zh": "ExchangeRate-API 每日参考汇率（Sun, 27 Dec 2026）。"
    },
    "url": "https://www.exchangerate-api.com/"
   },
@@ -24,8 +24,8 @@
    "rate": 7.8382,
    "status": "verified",
    "note": {
-    "en": "Daily reference rate from ExchangeRate-API (Sat, 26 Dec 2026).",
-    "zh": "ExchangeRate-API 每日参考汇率（Sat, 26 Dec 2026）。"
+    "en": "Daily reference rate from ExchangeRate-API (Sun, 27 Dec 2026).",
+    "zh": "ExchangeRate-API 每日参考汇率（Sun, 27 Dec 2026）。"
    },
    "url": "https://www.exchangerate-api.com/"
   },
@@ -406,6 +406,12 @@
    "v": 3636.99,
    "s": "gold-api.com (spot XAU/USD)",
    "u": "https://gold-api.com/"
+  },
+  {
+   "d": "2026-12-27",
+   "v": 3636.99,
+   "s": "gold-api.com (spot XAU/USD)",
+   "u": "https://gold-api.com/"
   }
  ],
  "week52": {
@@ -529,38 +535,23 @@
  ],
  "news": [
   {
-   "region": "UAE",
-   "date": "2026-12-26T02:30:47+00:00",
+   "region": "Hong Kong",
+   "date": "2026-12-27T03:57:00+00:00",
    "auto": true,
    "h": {
-    "en": "Gold Rate Today in Bangalore, 26 Dec 2026 - Live 18K, 22K & 24K Gold Prices",
-    "zh": "Gold Rate Today in Bangalore, 26 Dec 2026 - Live 18K, 22K & 24K Gold Prices"
+    "en": "Loyalty pays in gold at Haidilao — hotpot giant hands out RM62m in staff bonuses",
+    "zh": "Loyalty pays in gold at Haidilao — hotpot giant hands out RM62m in staff bonuses"
    },
    "i": {
     "en": "Check the article for how this affects supply, demand, the dollar or interest rates.",
     "zh": "请查看原文，了解其对供需、美元或利率的影响。"
    },
-   "s": "Kotak Neo",
-   "u": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBIS3F4MDVZR0tIVWlxMVltN080VkdVODBxWk9NTnp2Z2t6ODdyZ2ktSWNjM2RFSWIwWGU5UmZONnVZR1A3MUE5MG55aW5PNkpTRlJyTmVJZlItcmxaUlN4MFFYMVo4X3lFb0lrOWVMdUtnaWs?oc=5"
-  },
-  {
-   "region": "Malaysia",
-   "date": "2026-12-26T01:39:16+00:00",
-   "auto": true,
-   "h": {
-    "en": "China’s lab-grown diamond boom, fading demand squeeze global industry",
-    "zh": "China’s lab-grown diamond boom, fading demand squeeze global industry"
-   },
-   "i": {
-    "en": "Check the article for how this affects supply, demand, the dollar or interest rates.",
-    "zh": "请查看原文，了解其对供需、美元或利率的影响。"
-   },
-   "s": "Free Malaysia Today",
-   "u": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQSXBBcnNwdkY2alB4SndsTktzWHk3Um1aY0FOQ2tQWEZ5N0dnN09DbTJyTllQcGpsSnZkQ0NscUlqY1V3b3ZGemNsV01kVEJvaHB4X3pJSDhHczd5WGhKS2N2S184SmpZT1dQV0EtdFcyYUxuN3RYS2FKaWJMb3lNMTNyZ0lGOUZ1c2gyYzNab01pV191c0ZQNTZoNDFscmtFRXNkc2Z3ZjRZMXEta2dzYVkyd0NjbG9KSV9rQ1VWUnFIcnY2TFNScUFuWQ?oc=5"
+   "s": "Newswav",
+   "u": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQZFpsNzV2OV9xMHNwMWU0LUZLU0RLYldQZG9feEdpRUtGamVxdWMybFFrM0ZGUjRITE9GNV85LWxHRXozM181NF9qdzhLcklGbDY3VGk0X2FXS3RBX09Ud3N3V192MWt0NjRGN2ZPSm5BZlR3b1Byd2VpSWs1SjlPYWJyOGdiY0dSZG5jS0tobWFMZnlsSFBDSDc0TzZvd29KN2Z0OXNsR0I2M1RVN2RqSVZ6WGNPeG8?oc=5"
   },
   {
    "region": "Global",
-   "date": "2026-12-25T22:00:45+00:00",
+   "date": "2026-12-27T02:33:51+00:00",
    "auto": true,
    "h": {
     "en": "Gold 2027 outlook: can XAU/USD regain its shine?",
@@ -575,18 +566,48 @@
   },
   {
    "region": "US",
-   "date": "2026-12-25T13:18:00+00:00",
+   "date": "2026-12-26T19:02:00+00:00",
    "auto": true,
    "h": {
-    "en": "No more glitter: Gold to suffer third straight weekly loss on Fed rate hike concerns",
-    "zh": "No more glitter: Gold to suffer third straight weekly loss on Fed rate hike concerns"
+    "en": "Gold Price Heads for Worst Year Since 2013 as Fed Hikes Bite",
+    "zh": "Gold Price Heads for Worst Year Since 2013 as Fed Hikes Bite"
    },
    "i": {
     "en": "Interest-rate news: higher US rates or yields usually weigh on gold; lower ones tend to support it.",
     "zh": "利率消息：美国利率或收益率上升通常压制金价，下降则往往利好金价。"
    },
+   "s": "ClashReport",
+   "u": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQTlJMS21pQjdaMmI0YnpzZVlCMUIwR2VEQXg5YWpYcDV0ZDhQSUlWTVlORzlOMFlmTWZiTi1pbnQ3cTJ1a1BnbG1iNkU5QktfN0owWWF3aXdtUXBaeVVfeV9lYlFOYk0xUDhOQmdFdVA1a05PUkR0elFXdUJQd0FBSkYxVFBFeHFaRTIzVjNzRjZEa2x3ZzBvTUVrUGZNcURFY2hhUlhDZTRkYkVJV243NXNETjBWYUkwRnU5cmhUTUlUS2s?oc=5"
+  },
+  {
+   "region": "Hong Kong",
+   "date": "2026-12-26T11:27:00+00:00",
+   "auto": true,
+   "h": {
+    "en": "Chinese hotpot chain Haidilao gives US$15 million in gold rewards to long-term employees",
+    "zh": "Chinese hotpot chain Haidilao gives US$15 million in gold rewards to long-term employees"
+   },
+   "i": {
+    "en": "Geopolitical risk: uncertainty often lifts safe-haven demand for gold.",
+    "zh": "地缘政治风险：不确定性往往提升黄金的避险需求。"
+   },
    "s": "The Star",
-   "u": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPcDRmWEdTTEE0cXNGQ0t4NExuZDExX1dlZU9fTVpSejdhQk9vcnVadlVpV2ZBeU9PQXBhdzE2RFFvTmpieU56ZHFpUXNtcVpkSWJ3Z3NqV0FwYm4tTHZtUUktX1RzZTd5bmJDMkFRbHZkU2U4dDVMTzNaQ3ItbDNFSHM4MW5qQ1ZVTklXek1YQ2NPYlA0YmV5VXMyVWduTjNnOHFabWpoTjRUWkN0UTFqcndvV1JyN2Z5eFVBVENHX2tBWjhiVFMyaW9Oek5qQi0xWkJ6N1pZQXZXU19hcXVzMQ?oc=5"
+   "u": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOVG1mR3BWa1dFNWxVa2FyemM4WUNJN1BIakZVVEpubE5TRkd2QzAtamMyVFhFN2p5RllVc0p0aXdLV0FSeUFUVy1SWENNc3ZIb3hjV0YxMkc0dHhtb3hkZG01UFVBRDJBV09yS2N6OWlEbmd5elJtSjFQWExMeVU5Ym1LMnlMRHVHTkU4aHNDb0RuQmozRm1XZmVuR2pCYmdKX2Y1TkxJSmNpVWhEZFRYR2t1a0s3X09abzN2Y2tScU5Qekp4UUJZZ2luRFVNTFRiVUxGRzFOMUpneW95MURaX2c1UGQ?oc=5"
+  },
+  {
+   "region": "UAE",
+   "date": "2026-12-25T03:50:52+00:00",
+   "auto": true,
+   "h": {
+    "en": "UAE gold: Prices head for worst year since 2013, will 2027 bring more relief?",
+    "zh": "UAE gold: Prices head for worst year since 2013, will 2027 bring more relief?"
+   },
+   "i": {
+    "en": "UAE: the dirham is pegged to the USD, so Dubai gold rates follow spot gold almost one-for-one.",
+    "zh": "阿联酋：迪拉姆与美元挂钩，迪拜金价几乎与现货同步。"
+   },
+   "s": "Gulf News",
+   "u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOR1VuTHNITE9wTEZqUlZrTzdoVndLbjZqaGdLd2hzdjFJczlqeEFXcnYyMklIZHpNRHZEV0lLOTQtZnN6aThxU1hYWDBkTjF6N2E1Mkt6Yl9nTE5hVWJwTEhFRlBCM2hTR3BfdU9YY05qeFNIWHN6THpHc0ZSMG1JME5aaERIdkVlWFlaTTRjclZwNjY1S21Idmg3LXVfeHgzUjlhbXF4RWZaM3JrOU9JMWVrc0FZQXY5RXBmLVdqbHByQdIB1AFBVV95cUxQTkpIUFhOZkhNakpSTlVjbUk4THdQRVZkek00QlE4NkhDU1d4SVIzR2ktQnlZYmZOZGdqT3NNXzYyVG5EMnNJclJxU3kySDZwa084UXJZM2hCdnJDSmN5SHl4ejVfVUdBZXM4RzdIUlNtUXpjOHBsVDZRZnBQMEY1dEJzZE9RTnJKem9HNjJmTndyZGFCQm1SanRBdmtZQTF6cHlxRXA2TU9mcGNCNmdackZsdlFPdDJvY3VxWURQNkhHUV9wRFdkMWxDa2FHc0Iyek1vTQ?oc=5"
   },
   {
    "region": "Global",
@@ -604,6 +625,21 @@
    "u": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1YZ3Ryd0lCZHp1UXFHUTljMHY5TGY3Q2xhVl9HcVlUWV85WlpwTjk2T3loWmZlT0NPVkpZYnR2V2k4VXdYa3VRZ2RfVnVHTUZvd2lrWnMxU1M3MEFzQXV6Y25IZTdwcG1Pa0ZyRUZPNjZ6SnRVWHc?oc=5"
   },
   {
+   "region": "US",
+   "date": "2026-12-24T23:09:56+00:00",
+   "auto": true,
+   "h": {
+    "en": "Gold fluctuates as traders weigh Fed rate outlook",
+    "zh": "Gold fluctuates as traders weigh Fed rate outlook"
+   },
+   "i": {
+    "en": "Interest-rate news: higher US rates or yields usually weigh on gold; lower ones tend to support it.",
+    "zh": "利率消息：美国利率或收益率上升通常压制金价，下降则往往利好金价。"
+   },
+   "s": "KLSE Screener",
+   "u": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPei12QXpUZ3VVNnZ0SmpXTmtnSTVWTVIwMHVyYzhkWTh3ZUo3M0xyUzVGcGN5ampYVFBxSUJ2TkNpT2JyQndjUHE5NDhLdS0wUS1JaXk1bUo1MlZ5MHEyeU4xeGh5dE91RUMyU2VEQTZLbUNqWnlzVWF1Vy1MM0t2TVlmQ3J3X0JMb1JHdTZQQXRORkNOMUNvRndVTHVxX1It?oc=5"
+  },
+  {
    "region": "UAE",
    "date": "2026-12-24T16:03:00+00:00",
    "auto": true,
@@ -619,19 +655,19 @@
    "u": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9QV0hWRUxTbHhlSjVQdjdQQjltcFRnT1dVQWhHbmhESTVielozWVlDSzIyNUtfN0NyS1FsMnE1SG1peUxTX1VZVzJMLTlKZkZ5LUVHa2xPTHJGMnV6MExpT1hxX0V2LWliVkRmTDE4V0JId3ly?oc=5"
   },
   {
-   "region": "Hong Kong",
-   "date": "2026-12-24T11:42:00+00:00",
+   "region": "Malaysia",
+   "date": "2026-12-24T15:11:00+00:00",
    "auto": true,
    "h": {
-    "en": "​​​​​​​Laos seeks wider access to Hong Kong’s food market",
-    "zh": "​​​​​​​Laos seeks wider access to Hong Kong’s food market"
+    "en": "Gold Price Today: December 24, 2026",
+    "zh": "Gold Price Today: December 24, 2026"
    },
    "i": {
-    "en": "Hong Kong: the HKD is pegged to the USD, so local gold tracks spot; demand from mainland China also matters.",
-    "zh": "香港：港元与美元挂钩，本地金价跟随现货；内地需求也有影响。"
+    "en": "Check the article for how this affects supply, demand, the dollar or interest rates.",
+    "zh": "请查看原文，了解其对供需、美元或利率的影响。"
    },
-   "s": "The Star",
-   "u": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPTXJleU4yX0RrM2tPU2pYY3Vfa2VPOGZDamJXYlJCLVE0Yk5WNlFOQmRHYWV2SThCNzZLdDBCNnFpUG9rTlFqcGFOR0lobExXSmtQYUdIamV2S21hQmZhX0V1RWxmWElmYjhsM0FfMGNNQ0hQa2lpUTZXMDFmNS0tYkVYa25JN091OG5vV3E4NTFOdnJHMi1UWm9fZU1wUmdIeTVhNTU1aVJ2Um5PQm9ZdmNB?oc=5"
+   "s": "Forbes",
+   "u": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1zX1NXTllPckpxeXBCVHlJc0I2dDBaRVRVdllsN19XQUhXYjBxWkx5TjNlVGF4NWx2RDFkSzA0V2FocXh4Z2lrUHMzZkV3a3ZnVXMwZjhZdU9LLWVQX3RyNVVn?oc=5"
   },
   {
    "region": "Malaysia",
@@ -647,41 +683,11 @@
    },
    "s": "The Star",
    "u": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPcjRNTk5JMVQ5elVEa3N6Mkc0QXFxeEdubFI3ektGVlRkOHZGVVIxWlJNRkFkdzQ2NnY4TjNDNDlGbWZaUW9SUHlRcW4yYW9Vd1hDaXVlWUxFeTYyVU9EZ00zaEhjaGFQSWJYTFJEMlZhNWRWUmJaZmVteW9WSldtTGQta0NoeWNVR0pUdzB2NWhfb1diUUY0Z3pTSHEwOXp2cllGU0pldGpLdWh1RGpKZzA4ZnM?oc=5"
-  },
-  {
-   "region": "US",
-   "date": "2026-12-24T00:49:42+00:00",
-   "auto": true,
-   "h": {
-    "en": "Gold subdued as US inflation data fuels Fed rate hike bets",
-    "zh": "Gold subdued as US inflation data fuels Fed rate hike bets"
-   },
-   "i": {
-    "en": "Interest-rate news: higher US rates or yields usually weigh on gold; lower ones tend to support it.",
-    "zh": "利率消息：美国利率或收益率上升通常压制金价，下降则往往利好金价。"
-   },
-   "s": "NST Online",
-   "u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPaUpncXZMUmN2M1E5dWNTdGl3Y3RkMVZnb2gxaXZEYXhzTW1odjI5aUJtTzJpS3plcWZpOE04eFdOeFNYOUxNNXpRNGtBLUI0ZzhRSTRITUJmNDg5SDc1Zm9NNFY2OTJ3Zmc3ZGpndElxbEtRVU1PRHR0WWdxQlRtYnppel9oSnFkQzF4NjFyd296dHNCdXF3Y2h5NFZIYkx1TlY2VXYxc1FXOHpVWmF5MtIBtgFBVV95cUxOU0xWRUZPSVpDcjJTTW94Wmg0dGFGY1RMeXh2WDE2WDY1NUZCTXl2U0p0c3kxa3c0bGNMMXQ3MDNpTnRMbWtaZUVxUG9lbWFlQVpkUEFjOG5HUGEwUE5melpTTXBiWWFEdGxBTk44LS1pdV9SYmJuNUVSeXlNOE5TekZZQklXWm9zMmdhNUhvcTZ2SHVrbmM4dUFjb2RGdTBPSFdNeWV0cGZiX1BJbE4wbDBiaW12Zw?oc=5"
-  },
-  {
-   "region": "Hong Kong",
-   "date": "2026-12-23T22:48:26+00:00",
-   "auto": true,
-   "h": {
-    "en": "Hong Kong Gold Industry Group Limited Market Cap – HKEX:2623",
-    "zh": "Hong Kong Gold Industry Group Limited Market Cap – HKEX:2623"
-   },
-   "i": {
-    "en": "Hong Kong: the HKD is pegged to the USD, so local gold tracks spot; demand from mainland China also matters.",
-    "zh": "香港：港元与美元挂钩，本地金价跟随现货；内地需求也有影响。"
-   },
-   "s": "TradingView",
-   "u": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBGMm5raGdQdUVKUTFfRkhGU2FmdEdkZTdiVUNfYkx0TkZFaktQVE9iOHBlRmVxRnhWdzFwbnRHQ3NIbmJzdlhCWDE2ZmR5YUE0aWJrQnlrOV9ydkJmakkxbFFTaVJtajhTeHZMVGNRM3hGbm9DOURN?oc=5"
   }
  ],
  "schemaVersion": 1,
  "lastRefresh": {
-  "at": "2026-12-26T14:30:34+08:00",
+  "at": "2026-12-27T14:21:45+08:00",
   "by": "GitHub Actions",
   "note": "spot 3636.99; week52; model down; MYR 4.1585; kijang 2026-12-24; news 10"
  },
@@ -822,7 +828,7 @@
   ]
  },
  "model": {
-  "asOf": "2026-12-26T14:30:34+08:00",
+  "asOf": "2026-12-27T14:21:45+08:00",
   "spot": 3636.99,
   "dailyVolPct": 1.63,
   "annualVolPct": 25.8,
